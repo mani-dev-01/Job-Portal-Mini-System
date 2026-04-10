@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Job Portal</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container mt-5">
+      <h1 class="text-center">💼 Job Portal</h1>
+
+      <a href="/add" class="btn btn-primary mb-3">Add Job</a>
+
+      <ul class="list-group">
+        {% for job in jobs %}
+        <li class="list-group-item">
+          <strong>{{ job[1] }}</strong> - {{ job[2] }}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </body>
+</html>
